@@ -1,0 +1,10 @@
+{
+    "asset": {
+        "version": "1.1",
+        "generator": "PureCodeGLBConverter_HLOD"
+    },
+    "geometricError": 1000.0,
+    "root": {
+        "boundingVolume": {
+            "box": [
+                
